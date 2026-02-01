@@ -1,0 +1,41 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Earn BD</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Free online earning platform">
+  <style>
+    body{margin:0;font-family:Arial, sans-serif;background:#0f172a;color:white;text-align:center}
+    header{padding:30px;background:#020617}
+    h1{margin:0;color:#38bdf8}
+    .hero{padding:60px 20px}
+    .btn{display:inline-block;margin:15px;padding:15px 25px;background:#38bdf8;color:#020617;text-decoration:none;border-radius:8px;font-weight:bold}
+    .card{background:#020617;margin:20px;padding:20px;border-radius:12px}
+    footer{padding:20px;background:#020617;font-size:14px;color:#94a3b8}
+  </style>
+</head>
+<body><header>
+  <h1>Smart Earn BD</h1>
+  <p>Free Online Earning Platform</p>
+</header><section class="hero">
+  <h2>Earn Money Online Easily 💰</h2>
+  <p>Click, Explore & Earn from Trusted Platforms</p>
+  <a href="https://www.effectivegatecpm.com/wiep88ikc?key=562e3185fee66a89b5fac64318153986" class="btn">Start Earning</a>
+</section><section class="card">
+  <h3>🔥 Why Choose Us?</h3>
+  <p>✔ Free access</p>
+  <p>✔ No investment</p>
+  <p>✔ Easy earning method</p>
+  <p>✔ Daily opportunities</p>
+</section><section class="card">
+  <h3>💡 How It Works</h3>
+  <p>1️⃣ Click earning link</p>
+  <p>2️⃣ Explore offers</p>
+  <p>3️⃣ Complete simple steps</p>
+  <p>4️⃣ Earn rewards 💰</p>
+</section><section class="hero">
+  <a href="https://www.effectivegatecpm.com/wiep88ikc?key=562e3185fee66a89b5fac64318153986" class="btn">💰 Earn Now</a>
+</section><footer>
+  <p>© 2026 Smart Earn BD | All Rights Reserved</p>
+</footer></body>
+</html>
